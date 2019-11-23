@@ -17,5 +17,5 @@ docker run -d --name jaeger \
 
 http://localhost:16686/search
 
-https://opentracing.io/guides/golang/quick-start/
-https://medium.com/@masroor.hasan/tracing-infrastructure-with-jaeger-on-kubernetes-6800132a677
+* https://opentracing.io/guides/golang/quick-start/
+* https://medium.com/@masroor.hasan/tracing-infrastructure-with-jaeger-on-kubernetes-6800132a677
