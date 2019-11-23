@@ -19,4 +19,10 @@ argocd app create sealed-secrets --repo https://kubernetes-charts.storage.google
 
 ```
 argocd app create jaeger-operator --repo https://kubernetes-charts.storage.googleapis.com --helm-chart jaeger-operator --revision '*' --dest-server https://kubernetes.default.svc --dest-namespace kube-system --upsert --sync-policy automated --helm-set rbac.create=false
+kubectl apply -f - <<EOF
+apiVersion: jaegertracing.io/v1
+kind: Jaeger
+metadata:
+  name: simplest
+EOF
 ```
