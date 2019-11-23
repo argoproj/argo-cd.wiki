@@ -6,5 +6,11 @@ argocd app sync -l app.kubernetes.io/instance --async
 
 ## Prometheus Operator
 ```
-argocd app create prom-op --repo https://kubernetes.default.svc --chart prometheus-operatior --revision '*' --dest-server https://kubernetes.default.svc --dest-namespace default --upsert --sync-policy automated
+argocd app create prom-op --repo https://kubernetes-charts.storage.googleapis.com --helm-chart prometheus-operator --revision '*' --dest-server https://kubernetes.default.svc --dest-namespace default --upsert --sync-policy automated
+```
+
+## Sealed Secrets
+
+```
+argocd app create prom-op --repo https://kubernetes-charts.storage.googleapis.com --helm-chart sealed-secrets --revision '*' --dest-server https://kubernetes.default.svc --dest-namespace kube-system --upsert --sync-policy automated
 ```
