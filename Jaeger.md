@@ -19,3 +19,4 @@ http://localhost:16686/search
 
 * https://opentracing.io/guides/golang/quick-start/
 * https://medium.com/@masroor.hasan/tracing-infrastructure-with-jaeger-on-kubernetes-6800132a677
+* https://github.com/grpc-ecosystem/grpc-opentracing/tree/master/go/otgrpc
