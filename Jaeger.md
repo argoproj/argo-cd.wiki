@@ -13,9 +13,25 @@ docker run -d --name jaeger \
   jaegertracing/all-in-one:1.8
 ```
 
-
-
 http://localhost:16686/search
+
+Start new span:
+
+```
+span, ctx := opentracing.StartSpanFromContext(context.Background(), "kubeconfig")
+defer span.Finish()
+```
+
+Debug gPRC:
+
+```
+export GRPC_GO_LOG_VERBOSITY_LEVEL=99 
+export GRPC_GO_LOG_SEVERITY_LEVEL=info
+export GRPC_VERBOSITY=DEBUG
+export GRPC_TRACE=all  
+export GODEBUG=http2debug=2
+``` 
+
 
 * https://opentracing.io/guides/golang/quick-start/
 * https://medium.com/@masroor.hasan/tracing-infrastructure-with-jaeger-on-kubernetes-6800132a677
