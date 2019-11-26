@@ -32,6 +32,10 @@ export GRPC_TRACE=all
 export GODEBUG=http2debug=2
 ``` 
 
+```
+export GODEBUG='http2client=0 http2server=0'
+```
+
 
 * https://opentracing.io/guides/golang/quick-start/
 * https://medium.com/@masroor.hasan/tracing-infrastructure-with-jaeger-on-kubernetes-6800132a677
