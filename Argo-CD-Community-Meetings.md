@@ -1,5 +1,1 @@
-First Wednesday of the month.
-
-### Wed 5th Feb 10am PST (6pm UTC)
-
-[Join Meeting Using Zoom](https://zoom.us/j/284437230)
+Moved to [http://bit.ly/argo-cd-cmty-mtng](http://bit.ly/argo-cd-cmty-mtng).
